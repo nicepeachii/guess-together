@@ -83,3 +83,63 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Skyball.ogg — Bcjordan, CC BY-SA 3.0. Cropped, faded and transcoded to mono MP3 (bounce.mp3) under the same license.
 https://commons.wikimedia.org/wiki/File:Skyball.ogg
 https://creativecommons.org/licenses/by-sa/3.0/
+
+生活物件录音 / Household recordings
+These field recordings from PDsounds.org were released into the public domain by their authors. Sources on Wikimedia Commons. Excerpted, faded, normalized and encoded as a mono MP3 sprite.
+以下录音来自维基共享资源的公有领域录音库。经过截取、淡入淡出、音量调整和转码。
+
+russiandoll — https://commons.wikimedia.org/wiki/File:Computer_keyboard.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Metal_pot_and_lid_percu.ogg
+ezwa — https://commons.wikimedia.org/wiki/File:Alarm_clock_ticking.ogg
+planish — https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg
+gypsygirl — https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Retractable_pen_clickin.ogg
+hugh — https://commons.wikimedia.org/wiki/File:Rejection_letter_cut_into_pieces.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Sharpening_pencil.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Sticky_tape.ogg
+chocoholic — https://commons.wikimedia.org/wiki/File:Pouring_iced_tea.ogg
+cori — https://commons.wikimedia.org/wiki/File:Boiling_water_being_poured_into_a_mug_for_tea.ogg
+thore — https://commons.wikimedia.org/wiki/File:Cutlery_on_table.ogg
+hugh — https://commons.wikimedia.org/wiki/File:Boiling_lentils.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Ketchup_bottle_opening_and_closing_screw_top.ogg
+musicmaiden — https://commons.wikimedia.org/wiki/File:Peeling_a_carrot.ogg
+chocoholic — https://commons.wikimedia.org/wiki/File:Cereal_raisin_bran.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Breaking_spaghetti.ogg
+ezwa — https://commons.wikimedia.org/wiki/File:Coin_dropped_on_wooden_floor.ogg
+cori — https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Comic_spring_up_or_magic_trick.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Soft_whistle.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Table_ventilator.ogg
+ezwa — https://commons.wikimedia.org/wiki/File:Old_school_bell_1.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Radio_short_wave_frequency.ogg
+smijen — https://commons.wikimedia.org/wiki/File:Coffee_grinder.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Clickick_switch.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Inkjet_printer_on_and_off.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Metal_box_springs_open.ogg
+hugh — https://commons.wikimedia.org/wiki/File:Paperclips_dropped_jangled.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Hardcover_books_dropped.ogg
+thore — https://commons.wikimedia.org/wiki/File:Wood_and_cutlery.ogg
+stilgar — https://commons.wikimedia.org/wiki/File:Plastic_wrapping.ogg
+russiandoll — https://commons.wikimedia.org/wiki/File:Eating_potato_snacks.ogg
+ezwa — https://commons.wikimedia.org/wiki/File:Opening_a_box_of_chocolates.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Pouring_particles_like_grain.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Pumpspray_pfft.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Scrubbing_with_small_metal_bristled_brush.ogg
+jim_mowatt — https://commons.wikimedia.org/wiki/File:Washing_hands_in_sink.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Tearing_off_small_strip.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Shaking_a_bottle_of_gel.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Wound_up_toy_pedalling.ogg
+stephan — https://commons.wikimedia.org/wiki/File:Toy_phone_speed_dial.ogg
+qubodup — https://commons.wikimedia.org/wiki/File:Canon_digital_ixus_55_normalized_turn_on_off_take_photo_press_buttons.ogg
+ezwa — https://commons.wikimedia.org/wiki/File:Washing_machine_last_spin.ogg
+
+Instrument recordings — VSCO 2 Community Edition / CC0 1.0
+https://versilian-studios.com/vsco-community/
+https://creativecommons.org/publicdomain/zero/1.0/
+Versilian Studios / Simon Dalzell, Ivy Audio — https://github.com/sgossner/VSCO-2-CE/blob/master/Keys/Upright%20Piano/Player_dyn2_rr1_020.wav
+Versilian Studios — https://github.com/sgossner/VSCO-2-CE/blob/master/VSCO%201%20Percussion/drums/other/Bongos/LowBongo1.wav
+Versilian Studios — https://github.com/sgossner/VSCO-2-CE/blob/master/Percussion/Tamb1-Shake_v1_rr1_Sum.wav
+Versilian Studios — https://github.com/sgossner/VSCO-2-CE/blob/master/Percussion/Triangle3-HitFM_v1_rr2_Sum.wav
+Versilian Studios — https://github.com/sgossner/VSCO-2-CE/blob/master/Percussion/Sleighbells_Hit_v1_rr1_Mid.wav
+Versilian Studios — https://github.com/sgossner/VSCO-2-CE/blob/master/Percussion/Glock/glock_medium_C5.wav
