@@ -222,7 +222,7 @@ form{display:flex;gap:9px;align-items:center;margin:14px 0}
  #contents .compact.ten strong{font-size:14px}
 }
 @media(max-width:355px){#contents .compact.ten .item{width:37px;height:37px}#contents .compact.ten strong{font-size:13px}}
-.item{display:block;width:64px;height:64px;flex-shrink:0;background:url('./gear.png?v=79e5cc415668') 0 0/1000% 1100% no-repeat;pointer-events:none}
+.item{display:block;width:64px;height:64px;flex-shrink:0;background:url('./gear.png?v=84863cebdb3f') 0 0/1000% 1100% no-repeat;pointer-events:none}
 @media(max-width:660px) and (orientation:portrait){#instructions{bottom:calc(var(--bottom) + 75px);max-width:86vw;padding:4px 7px}#callout{top:25%;max-width:79vw}#corner{max-width:44vw}#corner #score{white-space:nowrap;letter-spacing:-.025em;padding:4px 6px}#corner #status,#corner #their{line-height:1.26}#target{top:calc(50% + 28px)}#target.domestic{top:auto;bottom:31%;padding:4px 9px;font-size:14px;max-width:68vw}#life{gap:2px}#hp i{width:9px;height:10px}#hp{gap:1px}#buff{font-size:13px;padding:1px 4px}#hotbar button{border-width:0}#touch #toss{bottom:calc(var(--bottom) + 177px)}#messages{max-width:68vw;top:calc(var(--top) + 104px)}}
 #hotbar .item{height:96%;width:96%;filter:drop-shadow(1px 2px 0 #17233485)}
 .cards .item{display:inline-block}
