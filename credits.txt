@@ -1,0 +1,85 @@
+隔墙猜物 · 音源与授权 / Field recordings and sound effects
+All clips have been excerpted, level-matched, filtered and converted to mono MP3.
+部分片段经过截取、滤波、响度调整和单声道 MP3 转码。游戏内按听者方位、距离和动作改变音量与音高。
+
+Opening_a_can.ogg — stephan / Public domain
+https://commons.wikimedia.org/wiki/File:Opening_a_can.ogg
+Small_pebbles_on_concrete.ogg — earthcalling / Public domain
+https://commons.wikimedia.org/wiki/File:Small_pebbles_on_concrete.ogg
+Assorted_gravel_rock_and_stones.ogg — stephan / Public domain
+https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg
+Honeybee-hive.ogg — Skinkie / CC0
+https://commons.wikimedia.org/wiki/File:Honeybee-hive.ogg
+Fire_Crackle.wav — Dma62 / CC0
+https://commons.wikimedia.org/wiki/File:Fire_Crackle.wav
+Bathtub_water_splashes.ogg — gradha / Public domain
+https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg
+Eating_snacks.ogg — earthcalling / Public domain
+https://commons.wikimedia.org/wiki/File:Eating_snacks.ogg
+Water_sloshing_in_a_small_bottle.ogg — tamanders / Public domain
+https://commons.wikimedia.org/wiki/File:Water_sloshing_in_a_small_bottle.ogg
+Knocking_on_wood_or_door.ogg — stephan / Public domain
+https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg
+Oil_boiling.ogg — ezwa / Public domain
+https://commons.wikimedia.org/wiki/File:Oil_boiling.ogg
+
+Kenney / Kenney Vleugels, CC0 1.0
+Impact Sounds — https://kenney.nl/assets/impact-sounds
+RPG Audio — https://kenney.nl/assets/rpg-audio
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Client library licenses
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+mqtt
+The MIT License (MIT)
+=====================
+
+Copyright (c) 2015-2016 MQTT.js contributors
+---------------------------------------
+
+*MQTT.js contributors listed at <https://github.com/mqttjs/MQTT.js#contributors>*
+
+Copyright 2011-2014 by Adam Rudd
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Concrete Steps 2 — Pwaivers, CC BY-SA 3.0. Transcoded mono MP3 (step.mp3), shared under the same license.
+https://commons.wikimedia.org/wiki/File:Concrete_Steps_2.ogg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Rubber_Duck_Squeaker.ogg — Dragonhawk12, CC BY-SA 4.0. Cropped, faded and transcoded to mono MP3 (duck.mp3) under the same license.
+https://commons.wikimedia.org/wiki/File:Rubber_Duck_Squeaker.ogg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Skyball.ogg — Bcjordan, CC BY-SA 3.0. Cropped, faded and transcoded to mono MP3 (bounce.mp3) under the same license.
+https://commons.wikimedia.org/wiki/File:Skyball.ogg
+https://creativecommons.org/licenses/by-sa/3.0/

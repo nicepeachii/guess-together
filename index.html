@@ -1,1 +1,64 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>隔墙猜物 · 好友对局</title><link rel="stylesheet" href="./globals.css"></head><body><div id="root"></div><script src="./app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#243545"><meta name="referrer" content="no-referrer">
+<title>隔墙猜物 · 空岛双人实验场</title>
+<link rel="icon" href="./cube.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./globals.css?v=dd420637c9da">
+</head>
+<body>
+<canvas id="scene" tabindex="0" aria-label="第一人称游戏场地"></canvas>
+<div id="shade"></div>
+<div id="boot"><img src="./cube.svg" width="68" height="68" alt=""><strong>正在搭建空岛…</strong><small id="load">准备工具和场地</small></div>
+<main id="home" hidden>
+ <div id="homePanel">
+  <div class="symbol"><span class="dotbox"></span>双人联机 <i></i> 3D 声音推理</div>
+  <h1 aria-label="隔墙猜物"><span>隔墙</span><b>猜物</b></h1>
+  <p>你藏一样东西，我隔着墙听。<br>能骗过朋友的耳朵吗？</p>
+  <div class="choices">
+   <button id="new" class="green chunky"><i data-icon="duo"></i>创建双人房间</button>
+   <button id="practice" class="chunky"><i data-icon="cube"></i>单人练习</button>
+   <button id="themes" class="theme">本局主题　<b id="topic">炉火与回声</b><i data-icon="swap"></i></button><button id="quick" class="theme">视频同题开局</button>
+  </div>
+ </div>
+ <footer><button id="about">操作与音源</button><span>免登录 · 无麦克风</span></footer>
+</main>
+<div id="hud" hidden>
+ <div id="corner">
+  <div id="status"><strong id="me"></strong><span id="myclaim"></span></div>
+  <div id="their"></div>
+  <div id="score"></div>
+ </div>
+ <div class="buttons" id="tools">
+  <button id="claim" class="green">声明</button><button id="say"><i data-icon="chat"></i><span>传话</span></button>
+  <button id="guess" class="yellow">猜物</button><button id="more" aria-label="菜单"><i data-icon="menu"></i></button>
+ </div>
+ <div id="damage"></div><div id="aim"><div></div></div>
+ <div id="target"></div><div id="dig"><div></div></div>
+ <div id="messages"></div><div id="count" hidden></div><div id="callout"></div>
+ <div id="instructions"></div>
+ <div id="dock">
+  <div id="life"><div id="hp"></div><b id="actual"></b><span id="buff"></span></div>
+  <div id="hotbar"></div>
+ </div>
+ <div id="touch">
+  <div id="pad"><div></div></div>
+  <button id="crouch">蹲</button>
+  <button id="jump" aria-label="跳跃"><i data-icon="jump"></i></button>
+  <button id="punch">敲 / 挖</button><button id="act">使用</button>
+  <button id="toss">抛</button>
+ </div>
+ <button id="bag" aria-label="背包"><i data-icon="bag"></i><span>背包 E</span></button>
+ <div id="result" hidden></div>
+ <div id="invite" hidden>
+  <div><b id="inviteTitle">等朋友加入</b><small id="inviteHint">邀请一位朋友，先在场内熟悉操作。</small></div>
+  <button class="green" id="copy"><i data-icon="link"></i>复制邀请链接</button>
+ </div>
+ <div id="startAudio" hidden><button class="green chunky" id="enable">进入场地，开启游戏音效</button></div>
+</div>
+<div id="top"><span id="net"></span><button class="square" id="sound" aria-label="调节游戏声音"><i data-icon="sound"></i></button><button class="square" id="how" aria-label="玩法说明">?</button></div>
+<div id="dialog" hidden><section role="dialog" aria-modal="true" aria-labelledby="title"><div class="head"><h2 id="title"></h2><button id="close" aria-label="关闭">×</button></div><div id="contents"></div></section></div>
+<div id="previews" hidden></div><output id="toast" hidden></output>
+<script src="./app.js?v=dd420637c9da" defer></script>
+</body></html>
